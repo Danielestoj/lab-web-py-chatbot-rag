@@ -1,4 +1,4 @@
-# 🐉 Chatbot RAG sobre documentos propios — Dragones y Mazmorras (D&D 5e)
+# 🐉 Chatbot RAG sobre documentos propios — Dragones y Mazmorras (Similar a D&D 5e)
 
 Este proyecto implementa un **chatbot con RAG (Retrieval Augmented Generation)** capaz de responder preguntas basadas **exclusivamente** en un conjunto de documentos locales relacionados con Dragones y Mazmorras 5ª edición.
 

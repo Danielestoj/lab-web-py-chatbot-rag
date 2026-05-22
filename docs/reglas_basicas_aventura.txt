@@ -1,0 +1,17 @@
+Título: Reglas Básicas para Aventureros Novatos
+
+El oficio de aventurero exige disciplina, ingenio y una comprensión mínima de cómo funciona el mundo. Estas reglas básicas son aceptadas en la mayoría de reinos civilizados.
+
+1. Pruebas de habilidad  
+Cuando un personaje intenta una acción incierta —forzar una puerta, rastrear huellas, convencer a un guardia— el Director de Juego solicita una prueba.
+El jugador lanza un dado de veinte caras y suma el modificador apropiado. Si el resultado iguala o supera la dificultad establecida, la acción tiene éxito.
+
+2. Ventaja y desventaja  
+En situaciones especialmente favorables, el personaje tira dos dados y se queda con el mayor. En circunstancias adversas, tira dos y se queda con el menor.
+
+3. Descanso corto y largo  
+Un descanso corto dura aproximadamente una hora y permite recuperar habilidades menores.
+Un descanso largo dura ocho horas e implica dormir o meditar; restaura la mayoría de recursos del aventurero.
+
+4. Daño y caída a 0 puntos de golpe  
+Cuando un personaje llega a 0 puntos de golpe, cae inconsciente. Debe realizar tiradas de salvación contra la muerte hasta estabilizarse o morir.

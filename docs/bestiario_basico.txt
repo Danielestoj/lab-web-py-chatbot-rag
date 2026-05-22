@@ -1,0 +1,20 @@
+Título: Bestiario Básico de Criaturas Comunes
+
+Este compendio recoge criaturas que un aventurero puede encontrar en sus primeras expediciones.
+
+Goblin  
+Pequeños humanoides verdes, astutos y cobardes. Suelen atacar en grupo y prefieren trampas antes que el combate directo.
+Puntos débiles: baja armadura y poca disciplina.
+
+Lobo Huargo  
+Una bestia grande y feroz, montura habitual de los goblins.
+Características: gran velocidad, mordisco poderoso y tendencia a derribar a su presa.
+
+Esqueleto Animado  
+Restos óseos reanimados por magia oscura.
+Fortalezas: inmunidad al veneno y resistencia a armas perforantes.
+Debilidades: ataques contundentes y magia radiante.
+
+Bandido Humano  
+Criminal oportunista que vive del robo en caminos y aldeas.
+Suelen rendirse si la batalla se vuelve en su contra.

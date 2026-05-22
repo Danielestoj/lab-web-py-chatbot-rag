@@ -1,0 +1,21 @@
+Título: Manual de Clases y Roles de Aventurero
+
+Guerrero  
+Especialista en combate físico. Puede usar casi cualquier arma y armadura.
+Destaca por su versatilidad y resistencia.
+
+Mago  
+Estudioso de lo arcano. Posee un amplio repertorio de hechizos, pero es físicamente frágil.
+Depende de su inteligencia y preparación previa.
+
+Pícaro  
+Experto en sigilo, trampas y ataques precisos.
+Ideal para infiltración y exploración.
+
+Clérigo  
+Canaliza el poder de una deidad.
+Puede curar heridas, repeler muertos vivientes y proteger a sus aliados.
+
+Bárbaro  
+Guerrero salvaje que entra en furia durante el combate.
+Su fuerza bruta le permite resistir golpes que derribarían a otros.
